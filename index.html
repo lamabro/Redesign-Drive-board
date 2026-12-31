@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redesign Drive Board - Altium Viewer</title>
+  <script src="https://viewer.altium.com/client/static/js/embed.js"></script>
+  <style>
+    html, body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #f4f6f8;
+    }
+
+    .altium-ecad-viewer {
+      width: 100%;
+      height: 100%;
+      box-sizing: border-box;
+    }
+  </style>
+</head>
+<body>
+  <div
+    class="altium-ecad-viewer"
+    data-project-src="./design.zip"
+    data-enabled-views="sch,pcb,3d,bom"
+    data-active-view="pcb"
+    data-src-type="Design"
+  >
+    <a href="https://www.altium365.com/viewer/">PCB File Viewer by Altium</a>
+  </div>
+</body>
+</html>
